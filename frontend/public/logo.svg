@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+  </defs>
+  <rect width="40" height="40" rx="10" fill="url(#g1)"/>
+  <!-- A shape built from geometric blocks -->
+  <path d="M20 8L10 32h4.5l2-5h7l2 5H30L20 8zm0 8.5L23.2 24h-6.4L20 16.5z" fill="white" opacity="0.95"/>
+  <!-- Small square accent -->
+  <rect x="28" y="8" width="4" height="4" rx="1" fill="white" opacity="0.4"/>
+</svg>
